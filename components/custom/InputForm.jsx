@@ -49,7 +49,7 @@ const InputForm = () => {
             if(!respons.ok){
                                 setIsLoading(false)
 
-                setError("faield to generate proposal)
+                setError("faield to generate proposal")
                 return
             };
             const data = await respons.json()
