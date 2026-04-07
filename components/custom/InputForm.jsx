@@ -9,7 +9,7 @@ const InputForm = () => {
     const currentUser = useUser();
     const unLoggedUser = currentUser?.user === null;
     const clerkId = currentUser?.user?.id
-    console.log("clerkId", clerkId)
+    // console.log("clerkId", clerkId)
 
     const [jobDescription, setJobDescription] = React.useState(null)
     const [file, setFile] = React.useState(null)
@@ -44,19 +44,19 @@ const InputForm = () => {
                 method: 'POST',
                 body: formdata
             })
-            console.log(respons)
+            // console.log(respons)
 
+            if(!respons.ok){
+                                setIsLoading(false)
+
+                setError("faield to generate proposal)
+                return
+            };
             const data = await respons.json()
-            if (respons.ok) {
                 setIsLoading(false)
                 setError(null)
 
-                console.log(data)
-            } else {
-                setIsLoading(false)
-                setError(data)
-            }
-            console.log(data)
+         
 
         } catch (error) {
             setIsLoading(false)
