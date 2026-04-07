@@ -69,7 +69,7 @@ const InputForm = () => {
     }
 
     return (
-        <div className='w-96 h-full flex flex-col py-10 px-5 border-r-2 border-gray-300 '>
+        <div className='w-96 h-full flex flex-col justify-end py-10 px-5 border-r-2 border-gray-300  '>
             {/* <div className='flex-1'>
                 Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quaerat officia, a dolorem atque asperiores ipsa quae obcaecati libero harum veritatis ducimus tempora aut sunt, ex reprehenderit ab quisquam, suscipit inventore?
             </div> */}

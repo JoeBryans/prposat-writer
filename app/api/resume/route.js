@@ -202,7 +202,7 @@ export async function POST(req) {
 
 export async function GET(req) {
     const currentuser = await currentUser()
-    const clerkId = currentuser.id
+    const clerkId = currentuser?.id
     // console.log("user", currentuser.id)
 
     try {
